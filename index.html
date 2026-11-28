@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0A0C11">
+<title>الرضا فون — تطبيق المكالمات والرسايل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{
+    margin:0;background:#0A0C11;color:#F2F5FA;
+    font-family:Tajawal,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.75;overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:
+      radial-gradient(120% 50% at 50% -10%,rgba(0,224,184,.16),transparent 62%),
+      radial-gradient(90% 45% at 100% 100%,rgba(122,92,255,.14),transparent 62%);
+  }
+  .wrap{position:relative;max-width:520px;margin:0 auto;padding:28px 20px 60px}
+  .logo{
+    width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin:0 auto 16px;
+    background:linear-gradient(140deg,#00E0B8,#4AD8FF 55%,#7A5CFF);
+    box-shadow:0 12px 32px rgba(0,224,184,.28);
+  }
+  h1{
+    font-size:26px;margin:0 0 6px;text-align:center;font-weight:700;
+    background:linear-gradient(90deg,#EAF7F3,#9FE8D8 45%,#B7A9FF);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lead{text-align:center;color:#8A93A6;font-size:14px;margin:0 0 22px}
+  .dl{
+    display:block;text-align:center;text-decoration:none;
+    padding:17px 20px;border-radius:18px;font-size:17px;font-weight:700;color:#04120E;
+    background:linear-gradient(135deg,#25E39A,#00E0B8 60%,#5AD1FF);
+    box-shadow:0 12px 30px rgba(0,224,184,.3);
+  }
+  .dl:active{transform:scale(.985)}
+  .meta{text-align:center;font-size:12px;color:#6B7488;margin-top:10px}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+    border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:18px;margin-top:16px;
+  }
+  h2{font-size:15px;margin:0 0 12px;color:#DCE4EF}
+  ul{margin:0;padding:0 18px 0 0;font-size:13.5px;color:#AEB7C7}
+  li{margin-bottom:9px}
+  li b{color:#E6ECF5;font-weight:700}
+  .shot{width:100%;max-height:600px;object-fit:cover;object-position:top;border-radius:18px;border:1px solid rgba(255,255,255,.08);display:block;margin-top:16px}
+  .steps{counter-reset:s;list-style:none;padding:0}
+  .steps li{counter-increment:s;position:relative;padding-right:34px;margin-bottom:12px;font-size:13.5px;color:#AEB7C7}
+  .steps li::before{
+    content:counter(s);position:absolute;right:0;top:2px;width:22px;height:22px;border-radius:50%;
+    background:rgba(0,224,184,.14);color:#6FF0D3;font-size:12px;font-weight:700;
+    display:grid;place-items:center;
+  }
+  .note{font-size:12.5px;color:#8A93A6}
+  .note b{color:#C6CFDE}
+  .foot{text-align:center;font-size:11.5px;color:#5F6779;margin-top:24px}
+  .foot a{color:#7C8698}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="logo">
+    <svg viewBox="0 0 24 24" width="32" height="32" fill="#04120E">
+      <path d="M6.62,10.79c1.44,2.83 3.76,5.14 6.59,6.59l2.2,-2.2c0.27,-0.27 0.67,-0.36 1.02,-0.24c1.12,0.37 2.33,0.57 3.57,0.57c0.55,0 1,0.45 1,1V20c0,0.55 -0.45,1 -1,1c-9.39,0 -17,-7.61 -17,-17c0,-0.55 0.45,-1 1,-1h3.5c0.55,0 1,0.45 1,1c0,1.25 0.2,2.45 0.57,3.57c0.11,0.35 0.03,0.74 -0.25,1.02l-2.2,2.2z"/>
+    </svg>
+  </div>
+
+  <h1>الرضا فون</h1>
+  <p class="lead">مكالماتك ورسايلك بشكل أنضف وأشيك، ورسايل العروض لوحدها بعيد عن رسايل الناس.</p>
+
+  <a class="dl" href="https://github.com/redaelafifi-maker/alreda-phone/releases/download/v1.0/alredaphone-1.0.apk">حمّل التطبيق (APK)</a>
+  <div class="meta">نسخة 1.0 · 126 كيلوبايت · أندرويد 8 وأحدث · مجاني بالكامل</div>
+
+
+  <div class="card">
+    <h2>إيه اللي جوه التطبيق</h2>
+    <ul>
+      <li><b>لوحة اتصال كبيرة</b> — بتكتب رقم أو أول حروف الاسم بالعربي وهو يطلّعلك جهة الاتصال.</li>
+      <li><b>المكالمات مرتبة</b> — بالنهاردة وامبارح، وكل مكالمة مكتوب نوعها (واردة، صادرة، لم يرد).</li>
+      <li><b>الرسايل متجمعة بالمُرسل</b> — ومقسمة بـ ٣ تصنيفات: جهات الاتصال، عروض، أرقام غريبة.</li>
+      <li><b>المفضلة</b> — ثبّت الأرقام اللي بتكلمها كتير فوق لوحة الاتصال.</li>
+      <li><b>حظر الأرقام</b> — تخفي رقم مزعج من قوائم التطبيق.</li>
+      <li><b>رد على الرسايل</b> من جوه التطبيق برسالة SMS عادية.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>طريقة التثبيت</h2>
+    <ol class="steps">
+      <li>افتح الصفحة دي من الموبايل على كروم، واضغط زر التحميل.</li>
+      <li>لو ظهر تحذير إن الملف من مصدر غير معروف، اختار <b>«تنزيل على أي حال»</b>.</li>
+      <li>افتح الملف اللي نزل، ولو الموبايل سأل اسمح بالتثبيت من المصدر ده.</li>
+      <li>أول ما تفتح التطبيق، اسمح له بالإذونات: جهات الاتصال، المكالمات، الرسايل.</li>
+    </ol>
+    <p class="note">التطبيق مش موجود على جوجل بلاي، عشان كده الموبايل بيعمل تحذير. الملف موقّع وبيتثبت عادي.</p>
+  </div>
+
+  <div class="card">
+    <h2>اللي التطبيق مش بيعمله (بصراحة)</h2>
+    <ul class="note">
+      <li><b>مش بيستبدل شاشة المكالمة.</b> لما تضغط اتصال، المكالمة بتفتح في شاشة الاتصال بتاعة الموبايل. أندرويد مش بيسمح لتطبيق عادي ياخد شاشة المكالمة إلا لو بقى «تطبيق الهاتف الرسمي»، وده مش آمن على مكالمات الطوارئ.</li>
+      <li><b>مابيسجلش المكالمات.</b> أندرويد ١٠ وأحدث بيمنع أي تطبيق عادي من تسجيل صوت المكالمة.</li>
+      <li><b>مابيشوفش رسايل واتساب</b> — بس رسايل SMS العادية اللي على الشريحة.</li>
+      <li><b>مابيجيبش إشعار بالرسايل الجديدة</b> وهو مقفول، لأن ده محتاج يبقى تطبيق الرسايل الافتراضي.</li>
+      <li>الحظر جوه التطبيق بس؛ عشان الرقم يتحظر على الموبايل كله اعمله من تطبيق الهاتف.</li>
+    </ul>
+  </div>
+
+  <p class="foot">الرضا فون — تطبيق مجاني لمحل الرضا · <a href="https://github.com/redaelafifi-maker/alreda-phone">الكود على جيت هاب</a></p>
+</div>
+</body>
+</html>
